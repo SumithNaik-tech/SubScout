@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SubScout | Premium Subscription Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-blobs"></div>
+
+    <div class="app-container">
+        <header>
+            <div class="brand">
+                <h1>Sub<span>Scout</span></h1>
+                <p>Manage your digital footprint</p>
+            </div>
+            <div class="summary-cards">
+                <div class="stat-card">
+                    <span class="label">Monthly Burn</span>
+                    <span id="total-monthly" class="value">₹0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="label">Annual Projection</span>
+                    <span id="total-annual" class="value">₹0</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="input-section glass">
+            <input type="text" id="name" placeholder="Service (e.g. Netflix)">
+            <input type="number" id="amount" placeholder="Price (₹)">
+            <input type="date" id="date">
+            <button id="add-btn">Add Subscription</button>
+        </section>
+
+        <main id="sub-grid" class="sub-grid">
+            </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
